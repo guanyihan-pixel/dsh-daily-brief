@@ -1,0 +1,42 @@
+{
+  "name": "dsh-daily-brief",
+  "version": "0.1.0",
+  "description": "每日要闻：每天北京时间 8 点自动更新的国内 + 国际要闻，带中文摘要，在 DSH 里一句话读完。",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "news",
+    "daily-brief"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guanyihan-pixel/dsh-daily-brief.git"
+  },
+  "homepage": "https://guanyihan-pixel.github.io/daily-news/",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=3.0.0"
+  }
+}
